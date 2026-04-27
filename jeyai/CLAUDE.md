@@ -54,5 +54,5 @@ export class TenantSession extends Session {
 
 ## References
 - Fork Strategy: `/home/efmua/Jeyai/docs/fork-tracking/OPENCLAW_MERGE_STRATEGY.md`
-- AD-SDD: `/home/efmua/Jeyai/docs/adr/ADR-001-methodology-adsdd.md`
+- AD-SDD: `/home/efmua/Jeyai/docs/archive/adr/ADR-001-methodology-adsdd.md`
 - Main CLAUDE.md: `/home/efmua/Jeyai/CLAUDE.md`

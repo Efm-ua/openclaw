@@ -26,7 +26,7 @@ Each patch file must include:
 
 ## Adding a Patch
 
-1. Create ADR in `/home/efmua/Jeyai/docs/adr/`
+1. Create ADR in `/home/efmua/Jeyai/docs/archive/adr/`
 2. Add patch file here with clear documentation
 3. Update this table
 4. Create GitHub issue for removal tracking
